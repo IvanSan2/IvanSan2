@@ -15,6 +15,5 @@ I build with AI coding agents. I plan each feature, hand them the tasks, then re
 - Admiral Down, a mobile 3D naval battle game on Unity (private for now)
 - Haifa Podcast, a news podcast generated with Claude and ElevenLabs (going public after a cleanup)
 - [Orator](https://github.com/IvanSan2/Orator), an Android news app in Kotlin and Jetpack Compose (2023)
-- A [pull request](https://github.com/jankeesvw/herdr-issues/pull/8) to herdr-issues, a plugin for the Herdr terminal app
 
 [LinkedIn](https://www.linkedin.com/in/ivansann)
