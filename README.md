@@ -16,4 +16,4 @@ I build with AI coding agents. I plan each feature, hand them the tasks, then re
 - Admiral Down, a mobile 3D naval battle game on Unity (private for now)
 - [Orator](https://github.com/IvanSan2/Orator), an Android news app in Kotlin and Jetpack Compose (2023)
 
-[LinkedIn](https://www.linkedin.com/in/ivansann)
+[LinkedIn](https://www.linkedin.com/in/ivansann) · [Telegram](https://t.me/Ivan_San)
