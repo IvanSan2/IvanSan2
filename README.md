@@ -12,8 +12,8 @@ I build with AI coding agents. I plan each feature, hand them the tasks, then re
 
 ## On the side
 
+- [Podcast Autopilot](https://github.com/IvanSan2/podcast-autopilot), a Python tool that turns a week of news into a two-host podcast episode
 - Admiral Down, a mobile 3D naval battle game on Unity (private for now)
-- Haifa Podcast, a news podcast generated with Claude and ElevenLabs (going public after a cleanup)
 - [Orator](https://github.com/IvanSan2/Orator), an Android news app in Kotlin and Jetpack Compose (2023)
 
 [LinkedIn](https://www.linkedin.com/in/ivansann)
