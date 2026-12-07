@@ -15,5 +15,6 @@ I build with AI coding agents. I plan each feature, hand them the tasks, then re
 - [Podcast Autopilot](https://github.com/IvanSan2/podcast-autopilot), a Python tool that turns a week of news into a two-host podcast episode
 - Admiral Down, a mobile 3D naval battle game on Unity (private for now)
 - [Orator](https://github.com/IvanSan2/Orator), an Android news app in Kotlin and Jetpack Compose (2023)
+- [Branch Picker](https://github.com/IvanSan2/herdr-branch-picker), a mod for the [Herdr](https://herdr.dev) desktop app that switches git branches from the command palette or the status bar
 
 [LinkedIn](https://www.linkedin.com/in/ivansann) · [Telegram](https://t.me/Ivan_San)
